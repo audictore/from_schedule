@@ -1,0 +1,1 @@
+// Este archivo se puede dejar vacío en Prisma 5
