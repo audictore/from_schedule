@@ -8,6 +8,7 @@ import Aulas                  from './Aulas'
 import CargaAcademica         from './CargaAcademica'
 import MateriasEspecialidades from './MateriasEspecialidades'
 import PerfilDocente           from './PerfilDocente'
+import Horario                 from './Horario'
 
 const colorEstado = (estado) => ({
     ABIERTO:               '#FCB814',
@@ -83,6 +84,7 @@ export default function DashboardCoordinador() {
     if (vista === 'aulas')            return <Aulas            coordinacion={coordinacion} coordinaciones={coordsOrdenadas} onVolver={() => { setVista('dashboard'); cargar() }} />
     if (vista === 'carga')            return <CargaAcademica   coordinacion={coordinacion} coordinaciones={coordsOrdenadas} onVolver={() => { setVista('dashboard'); cargar() }} />
     if (vista === 'materiasEspecialidades') return <MateriasEspecialidades coordinacion={coordinacion} onVolver={() => { setVista('dashboard'); cargar() }} />
+    if (vista === 'horario')          return <Horario          coordinacion={coordinacion} coordinaciones={coordsOrdenadas} onVolver={() => { setVista('dashboard'); cargar() }} />
 
     return (
         <div style={{ fontFamily: 'monospace', minHeight: '100vh', backgroundColor: '#f5f5f5' }}>
@@ -226,6 +228,14 @@ export default function DashboardCoordinador() {
                                     <div>👨‍🏫 {coordinacion.docentes?.length || 0} docentes</div>
                                     <div>👥 {coordinacion.grupos?.length || 0} grupos</div>
                                 </div>
+                            </div>
+
+                            <div style={{ backgroundColor: 'white', padding: '1.5rem', borderRadius: '1rem', boxShadow: '0 2px 4px rgba(0,0,0,0.1)', border: '2px solid #3D7B93' }}>
+                                <h3>🗓️ Horario generado</h3>
+                                <p style={{ color: '#636466' }}>Ver horarios por grupo y por docente</p>
+                                <button onClick={() => setVista('horario')} style={{ padding: '0.5rem 1rem', backgroundColor: '#3D7B93', color: 'white', border: 'none', borderRadius: '0.5rem', cursor: 'pointer', fontWeight: 'bold' }}>
+                                    Ver horarios
+                                </button>
                             </div>
 
                         </div>

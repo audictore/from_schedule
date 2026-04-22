@@ -93,8 +93,74 @@ function determinarHorasClase(materia, docente) {
     return d
 }
 
-function generarHorarios(datos) {
+function generarHorarios(datos, opts = {}) {
+    const TIEMPO_SA     = opts.tiempoSA ?? 9000
     const ERRORES       = []
+
+    // ── Diagnóstico: razón detallada por la que falla una asignación ──
+    function diagnosticar(docente, materia, horasRestantes, tam) {
+        const grupo   = materia.grupo
+        const baseG   = grupo.turno === "matutino" ? [7,8,9,10,11,12,13,14,15,16,17] : [11,12,13,14,15,16,17,18,19,20]
+        const nombreM = materia.nombre_materia
+        const esT     = esTutoria(nombreM)
+        const esI     = esInglesNombre(nombreM)
+
+        // 1) Solapamiento turno
+        let overlapTurno = 0, overlapActual = 0
+        diasSemana.forEach(dia => {
+            const disp = parseDisp(docente.fila[dia])
+            const enTurno = disp.filter(h => baseG.includes(h))
+            overlapTurno += enTurno.length
+            overlapActual += docente[`lista_${dia}`].filter(h => baseG.includes(h)).length
+        })
+        if (overlapTurno === 0) return `sin disponibilidad en turno ${grupo.turno.toUpperCase()} del grupo`
+        if (overlapActual === 0) return `disp del turno ya saturada por otras asignaciones previas (tenía ${overlapTurno}h, quedan 0h)`
+        if (overlapActual < horasRestantes) return `solo le quedan ${overlapActual}h libres en turno del grupo, requiere ${horasRestantes}h`
+
+        // 2) Bloque contiguo
+        let huboContiguo = false
+        diasSemana.forEach(dia => {
+            const hG = grupo[`horario_${dia}`]
+            const hD = docente[`lista_${dia}`]
+            const libres = hG.filter(h => typeof h === 'number' && hD.includes(h))
+            for (let i = 0; i <= libres.length - tam; i++) {
+                if (libres[i + tam - 1] === libres[i] + tam - 1) huboContiguo = true
+            }
+        })
+        if (!huboContiguo) return `no hay ${tam}h contiguas libres compartidas entre grupo y docente`
+
+        // 3) Sesiones por día saturadas
+        let diasSinConflicto = 0
+        diasSemana.forEach(dia => {
+            const hG = grupo[`horario_${dia}`]
+            const ses = hG.filter(v => typeof v === 'string' && v.startsWith(nombreM)).length
+            if (esI) diasSinConflicto++
+            else if (esT && ses < 2) diasSinConflicto++
+            else if (!esT && ses < 1) diasSinConflicto++
+        })
+        if (diasSinConflicto === 0) return `grupo ya tiene el máximo de sesiones/día de esta materia en todos los días`
+
+        // 4) Tutoría limit (ya capturado antes, respaldo)
+        if (esT && ['PTC','ADMINISTRATIVO','COORDINADOR'].includes(docente.tipoOriginal) && docente.tutoriasScheduled >= 1) {
+            return `${docente.tipoOriginal} ya tiene 1 grupo tutorado (límite)`
+        }
+
+        // 5) Salón
+        let salonOk = false
+        diasSemana.forEach(dia => {
+            const hG = grupo[`horario_${dia}`]
+            const hD = docente[`lista_${dia}`]
+            const libres = hG.filter(h => typeof h === 'number' && hD.includes(h))
+            for (let i = 0; i <= libres.length - tam; i++) {
+                const hSel = libres.slice(i, i + tam)
+                if (hSel[tam-1] !== hSel[0]+tam-1) continue
+                if (buscarSalonParaBloque(materia.tipoSalonRequerido, grupo.cantidadAlumnos, dia, hSel)) salonOk = true
+            }
+        })
+        if (!salonOk) return `no hay salón tipo ${materia.tipoSalonRequerido || 'NORMAL'} disponible en bloques factibles`
+
+        return `conflicto múltiple (sin combinación factible docente+grupo+día+salón)`
+    }
     const MAPA_GRUPOS   = new Map()
     const MAPA_DOCENTES = new Map()
     const salones       = datos.salones || []
@@ -176,6 +242,11 @@ function generarHorarios(datos) {
     })
 
     // Inicializar asignaciones
+    const MISMO_HORARIO_IDS = new Set(
+        datos.asignaciones.filter(a => a.mismoHorario).map(a => a.materiaId)
+    )
+    const SYNC_SLOTS = new Map() // materiaId → [{dia, horas}]
+
     datos.asignaciones.forEach(asig => {
         const grupo   = MAPA_GRUPOS.get(asig.grupoId)
         const docente = MAPA_DOCENTES.get(asig.docenteId)
@@ -185,6 +256,8 @@ function generarHorarios(datos) {
             horas_materia:      parseInt(asig.horasMateria),
             tsu:                (asig.tsu && asig.tsu !== 'NA') ? asig.tsu : null,
             tipoSalonRequerido: asig.tipoSalonRequerido || null,
+            mismoHorario:       !!asig.mismoHorario,
+            materiaId:          asig.materiaId,
             grupo, docente,
             desglose_horas: {},
             _preReservada:  false
@@ -231,10 +304,54 @@ function generarHorarios(datos) {
                     horasRestantes--
                 })
             })
-            if (horasRestantes > 0) ERRORES.push(`D: ${docente.nombre_docente} | G: ${materia.grupo.nombre_grupo} | M: ${materia.nombre_materia}`)
+            if (horasRestantes > 0) {
+                const razon = diagnosticar(docente, materia, horasRestantes, 1)
+                ERRORES.push(`D: ${docente.nombre_docente} | G: ${materia.grupo.nombre_grupo} | M: ${materia.nombre_materia} | ⇒ ${razon}`)
+            }
             materia._preReservada = true
         })
     })
+
+    // ── SEMILLA INICIAL (solución manual como warm start) ─────────────
+    if (opts.semillaInicial && Array.isArray(opts.semillaInicial)) {
+        const normalizar = s => (s || '').toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim()
+        const mapaGrupoPorNombre = new Map([...MAPA_GRUPOS.values()].map(g => [normalizar(g.nombre_grupo), g]))
+        const mapaDocPorNombre   = new Map([...MAPA_DOCENTES.values()].map(d => [normalizar(d.nombre_docente), d]))
+
+        let colocadas = 0, rechazadas = 0
+        opts.semillaInicial.forEach(s => {
+            const grupo   = mapaGrupoPorNombre.get(normalizar(s.grupo))
+            const docente = mapaDocPorNombre.get(normalizar(s.docente))
+            if (!grupo || !docente) { rechazadas++; return }
+
+            const materia = grupo.materias.find(m =>
+                normalizar(m.nombre_materia) === normalizar(s.materia) &&
+                m.docente && m.docente.id === docente.id
+            )
+            if (!materia) { rechazadas++; return }
+            if (materia._preReservada) { rechazadas++; return }
+
+            // Verificar que la hora esté libre en el grupo y en la disp del docente
+            const hG     = grupo[`horario_${s.dia}`]
+            const hGS    = grupo[`horario_salon_${s.dia}`]
+            const idx    = hG.indexOf(s.hora)
+            if (idx < 0 || typeof hG[idx] !== 'number') { rechazadas++; return }
+            if (!docente[`lista_${s.dia}`].includes(s.hora)) { rechazadas++; return }
+
+            const salon = buscarSalonParaBloque(materia.tipoSalonRequerido, grupo.cantidadAlumnos, s.dia, [s.hora])
+            hG[idx]  = `${materia.nombre_materia} (${docente.nombre_docente})`
+            hGS[idx] = salonLabel(salon)
+            if (salon) ocuparSalon(salon.id, s.dia, [s.hora])
+            docente[`lista_${s.dia}`] = docente[`lista_${s.dia}`].filter(h => h !== s.hora)
+            docente[`asignado_${s.dia}`].push({ h: s.hora, txt: `${materia.nombre_materia} [${grupo.nombre_grupo}]`, salon: salonLabel(salon) })
+            docente.diasActivosGlobal.add(s.dia)
+
+            materia._horasColocadas = (materia._horasColocadas || 0) + 1
+            if (materia._horasColocadas >= materia.horas_materia) materia._preReservada = true
+            colocadas++
+        })
+        console.log(`[SEMILLA] ${colocadas} horas colocadas · ${rechazadas} rechazadas`)
+    }
 
     // ── GREEDY ────────────────────────────────────────────────────────
     listaOrdenada.forEach(docente => {
@@ -280,6 +397,34 @@ function generarHorarios(datos) {
                     return
                 }
                 docente.tutoriasScheduled++
+            }
+
+            // ── MISMO HORARIO: sync con primer grupo ya colocado ─────────
+            if (materia.mismoHorario && SYNC_SLOTS.has(materia.materiaId)) {
+                const slotsSinc = SYNC_SLOTS.get(materia.materiaId)
+                for (const { dia, horas } of slotsSinc) {
+                    const hG  = materia.grupo[`horario_${dia}`]
+                    const hGS = materia.grupo[`horario_salon_${dia}`]
+                    const hD  = docente[`lista_${dia}`]
+                    if (!horas.every(h => hD.includes(h))) {
+                        ERRORES.push(`[SYNC] ${docente.nombre_docente} no disp ${dia} ${horas} | M: ${materia.nombre_materia} | G: ${materia.grupo.nombre_grupo}`)
+                        continue
+                    }
+                    const salon = buscarSalonParaBloque(materia.tipoSalonRequerido, materia.grupo.cantidadAlumnos, dia, horas)
+                    horas.forEach(h => {
+                        const idx = hG.indexOf(h)
+                        if (idx < 0) return
+                        hGS[idx] = salonLabel(salon)
+                        hG[idx]  = `${materia.nombre_materia} (${docente.nombre_docente})`
+                    })
+                    if (salon) ocuparSalon(salon.id, dia, horas)
+                    docente[`lista_${dia}`] = docente[`lista_${dia}`].filter(h => !horas.includes(h))
+                    horas.forEach(h => docente[`asignado_${dia}`].push({
+                        h, txt: `${materia.nombre_materia} [${materia.grupo.nombre_grupo}]`, salon: salonLabel(salon)
+                    }))
+                    docente.diasActivosGlobal.add(dia)
+                }
+                return
             }
 
             materia.desglose_horas = determinarHorasClase(materia, docente)
@@ -336,6 +481,11 @@ function generarHorarios(datos) {
                     }))
                     docente.diasActivosGlobal.add(m.dia)
                     horasRestantes -= m.tam
+                    // Registrar slot del primer grupo para mismoHorario
+                    if (materia.mismoHorario) {
+                        if (!SYNC_SLOTS.has(materia.materiaId)) SYNC_SLOTS.set(materia.materiaId, [])
+                        SYNC_SLOTS.get(materia.materiaId).push({ dia: m.dia, horas: [...m.horas] })
+                    }
                     if (!esInglesPlaca && bloquesObj.length > 0) {
                         if (m.tam >= bloquesObj[0]) bloquesObj.shift()
                         else bloquesObj[0] -= m.tam
@@ -344,7 +494,8 @@ function generarHorarios(datos) {
                     if (!esInglesPlaca && bloquesObj.length > 0 && bloquesObj[0] > 1) {
                         let t = bloquesObj.shift(); bloquesObj.unshift(1, t-1); bloquesObj.sort((a,b) => b-a)
                     } else {
-                        ERRORES.push(`D: ${docente.nombre_docente} | G: ${materia.grupo.nombre_grupo} | M: ${materia.nombre_materia}`)
+                        const razon = diagnosticar(docente, materia, horasRestantes, Math.max(1, tam))
+                        ERRORES.push(`D: ${docente.nombre_docente} | G: ${materia.grupo.nombre_grupo} | M: ${materia.nombre_materia} | ⇒ ${razon}`)
                         horasRestantes = 0
                     }
                 }
@@ -638,7 +789,7 @@ function generarHorarios(datos) {
     const t0        = Date.now()
     let iter=0, acept=0, mejor=0, sinMejora=0
 
-    while (Date.now()-t0 < 9000) {
+    while (Date.now()-t0 < TIEMPO_SA) {
         const antes = serializarEstado()
         const mov   = generarVecino()
         if (!mov) { temperatura *= enf; iter++; sinMejora++; continue }

@@ -1,0 +1,2147 @@
+{
+  "grupos": {
+    "2°A": [
+      {
+        "dia": "lunes",
+        "hora": 7,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "martes",
+        "hora": 7,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "miercoles",
+        "hora": 7,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "jueves",
+        "hora": 7,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "viernes",
+        "hora": 7,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "lunes",
+        "hora": 8,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "martes",
+        "hora": 8,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "miercoles",
+        "hora": 8,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "jueves",
+        "hora": 8,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "viernes",
+        "hora": 8,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "lunes",
+        "hora": 9,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "martes",
+        "hora": 9,
+        "materia": "MICROECONOMÍA",
+        "docente": "Andres Dimas Espino"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 9,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "jueves",
+        "hora": 9,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "viernes",
+        "hora": 9,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "lunes",
+        "hora": 10,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "martes",
+        "hora": 10,
+        "materia": "MICROECONOMÍA",
+        "docente": "Andres Dimas Espino"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 10,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "jueves",
+        "hora": 10,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "viernes",
+        "hora": 10,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "lunes",
+        "hora": 11,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "martes",
+        "hora": 11,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 11,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "jueves",
+        "hora": 11,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "viernes",
+        "hora": 11,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "lunes",
+        "hora": 12,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "martes",
+        "hora": 12,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 12,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "jueves",
+        "hora": 12,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "viernes",
+        "hora": 12,
+        "materia": "TUTORIA",
+        "docente": "Andres Dimas Espino"
+      },
+      {
+        "dia": "lunes",
+        "hora": 13,
+        "materia": "MICROECONOMÍA",
+        "docente": "Andres Dimas Espino"
+      },
+      {
+        "dia": "martes",
+        "hora": 13,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 13,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "jueves",
+        "hora": 13,
+        "materia": "HABILIDADES SOCIOEMOCIONALES Y MANEJO DE CONFLICTOS",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "viernes",
+        "hora": 13,
+        "materia": "HABILIDADES SOCIOEMOCIONALES Y MANEJO DE CONFLICTOS",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "lunes",
+        "hora": 14,
+        "materia": "MICROECONOMÍA",
+        "docente": "Andres Dimas Espino"
+      },
+      {
+        "dia": "martes",
+        "hora": 14,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 14,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "jueves",
+        "hora": 14,
+        "materia": "HABILIDADES SOCIOEMOCIONALES Y MANEJO DE CONFLICTOS",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "viernes",
+        "hora": 14,
+        "materia": "HABILIDADES SOCIOEMOCIONALES Y MANEJO DE CONFLICTOS",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "lunes",
+        "hora": 15,
+        "materia": "TUTORIA",
+        "docente": "Andres Dimas Espino"
+      }
+    ],
+    "2°B": [
+      {
+        "dia": "lunes",
+        "hora": 7,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "martes",
+        "hora": 7,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "miercoles",
+        "hora": 7,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "jueves",
+        "hora": 7,
+        "materia": "HABILIDADES SOCIOEMOCIONALES Y MANEJO DE CONFLICTOS",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "viernes",
+        "hora": 7,
+        "materia": "HABILIDADES SOCIOEMOCIONALES Y MANEJO DE CONFLICTOS",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "lunes",
+        "hora": 8,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "martes",
+        "hora": 8,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "miercoles",
+        "hora": 8,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "jueves",
+        "hora": 8,
+        "materia": "HABILIDADES SOCIOEMOCIONALES Y MANEJO DE CONFLICTOS",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "viernes",
+        "hora": 8,
+        "materia": "HABILIDADES SOCIOEMOCIONALES Y MANEJO DE CONFLICTOS",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "lunes",
+        "hora": 9,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "martes",
+        "hora": 9,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 9,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "jueves",
+        "hora": 9,
+        "materia": "MICROECONOMÍA",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "viernes",
+        "hora": 9,
+        "materia": "MICROECONOMÍA",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "lunes",
+        "hora": 10,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "martes",
+        "hora": 10,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 10,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "jueves",
+        "hora": 10,
+        "materia": "MICROECONOMÍA",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "viernes",
+        "hora": 10,
+        "materia": "MICROECONOMÍA",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "lunes",
+        "hora": 11,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "martes",
+        "hora": 11,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 11,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "jueves",
+        "hora": 11,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "viernes",
+        "hora": 11,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "lunes",
+        "hora": 12,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "martes",
+        "hora": 12,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 12,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "jueves",
+        "hora": 12,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "viernes",
+        "hora": 12,
+        "materia": "TUTORIA",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "lunes",
+        "hora": 13,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "martes",
+        "hora": 13,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 13,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "jueves",
+        "hora": 13,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "viernes",
+        "hora": 13,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "lunes",
+        "hora": 14,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "martes",
+        "hora": 14,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 14,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "jueves",
+        "hora": 14,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "viernes",
+        "hora": 14,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "lunes",
+        "hora": 15,
+        "materia": "TUTORIA",
+        "docente": "Horacio Sánchez Hernández"
+      }
+    ],
+    "2°C": [
+      {
+        "dia": "lunes",
+        "hora": 7,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "martes",
+        "hora": 7,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "miercoles",
+        "hora": 7,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "jueves",
+        "hora": 7,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "viernes",
+        "hora": 7,
+        "materia": "TUTORIA",
+        "docente": "Alonzo Lara Flores"
+      },
+      {
+        "dia": "lunes",
+        "hora": 8,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "martes",
+        "hora": 8,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "miercoles",
+        "hora": 8,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "jueves",
+        "hora": 8,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "viernes",
+        "hora": 8,
+        "materia": "TUTORIA",
+        "docente": "Alonzo Lara Flores"
+      },
+      {
+        "dia": "lunes",
+        "hora": 9,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "martes",
+        "hora": 9,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 9,
+        "materia": "MICROECONOMÍA",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "jueves",
+        "hora": 9,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "viernes",
+        "hora": 9,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "lunes",
+        "hora": 10,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "martes",
+        "hora": 10,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 10,
+        "materia": "MICROECONOMÍA",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "jueves",
+        "hora": 10,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "viernes",
+        "hora": 10,
+        "materia": "PLANEACIÓN ESTRATÉGICA",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "lunes",
+        "hora": 11,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "martes",
+        "hora": 11,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 11,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "jueves",
+        "hora": 11,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "viernes",
+        "hora": 11,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "lunes",
+        "hora": 12,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "martes",
+        "hora": 12,
+        "materia": "CONTABILIDAD II",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 12,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "jueves",
+        "hora": 12,
+        "materia": "INGLES II",
+        "docente": ""
+      },
+      {
+        "dia": "viernes",
+        "hora": 12,
+        "materia": "HABILIDADES SOCIOEMOCIONALES Y MANEJO DE CONFLICTOS",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "lunes",
+        "hora": 13,
+        "materia": "MICROECONOMÍA",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "martes",
+        "hora": 13,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 13,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "jueves",
+        "hora": 13,
+        "materia": "HABILIDADES SOCIOEMOCIONALES Y MANEJO DE CONFLICTOS",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "viernes",
+        "hora": 13,
+        "materia": "HABILIDADES SOCIOEMOCIONALES Y MANEJO DE CONFLICTOS",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "lunes",
+        "hora": 14,
+        "materia": "MICROECONOMÍA",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "martes",
+        "hora": 14,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 14,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "jueves",
+        "hora": 14,
+        "materia": "HABILIDADES SOCIOEMOCIONALES Y MANEJO DE CONFLICTOS",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "lunes",
+        "hora": 15,
+        "materia": "PROBABILIDAD Y ESTADÍSTICA",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "jueves",
+        "hora": 15,
+        "materia": "DERECHO CORPORATIVO",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      }
+    ],
+    "5°A (GCH)": [
+      {
+        "dia": "lunes",
+        "hora": 13,
+        "materia": "PROYECTO INTEGRADOR II",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "martes",
+        "hora": 13,
+        "materia": "SEGURIDAD E HIGIENE LABORAL",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 13,
+        "materia": "SEGURIDAD E HIGIENE LABORAL",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "jueves",
+        "hora": 13,
+        "materia": "TUTORIA",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "viernes",
+        "hora": 13,
+        "materia": "SUELDOS Y SALARIOS II",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "lunes",
+        "hora": 14,
+        "materia": "PROYECTO INTEGRADOR II",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "martes",
+        "hora": 14,
+        "materia": "SEGURIDAD E HIGIENE LABORAL",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 14,
+        "materia": "SEGURIDAD E HIGIENE LABORAL",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "jueves",
+        "hora": 14,
+        "materia": "TUTORIA",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "viernes",
+        "hora": 14,
+        "materia": "LIDERAZGO DE EQUIPOS DE ALTO DESEMPEÑO",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "lunes",
+        "hora": 15,
+        "materia": "DESARROLLO ORGANIZACIONAL",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "martes",
+        "hora": 15,
+        "materia": "DESARROLLO ORGANIZACIONAL",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 15,
+        "materia": "DESARROLLO ORGANIZACIONAL",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "jueves",
+        "hora": 15,
+        "materia": "SUELDOS Y SALARIOS II",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "viernes",
+        "hora": 15,
+        "materia": "LIDERAZGO DE EQUIPOS DE ALTO DESEMPEÑO",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "lunes",
+        "hora": 16,
+        "materia": "DESARROLLO ORGANIZACIONAL",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "martes",
+        "hora": 16,
+        "materia": "DESARROLLO ORGANIZACIONAL",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 16,
+        "materia": "DESARROLLO ORGANIZACIONAL",
+        "docente": "Guillermo Nicolas Martinez Sanchez"
+      },
+      {
+        "dia": "jueves",
+        "hora": 16,
+        "materia": "SUELDOS Y SALARIOS II",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "viernes",
+        "hora": 16,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "lunes",
+        "hora": 17,
+        "materia": "SUELDOS Y SALARIOS II",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "martes",
+        "hora": 17,
+        "materia": "DESARROLLO DEL CAPITAL HUMANO",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 17,
+        "materia": "DESARROLLO DEL CAPITAL HUMANO",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "jueves",
+        "hora": 17,
+        "materia": "LIDERAZGO DE EQUIPOS DE ALTO DESEMPEÑO",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "viernes",
+        "hora": 17,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "lunes",
+        "hora": 18,
+        "materia": "SUELDOS Y SALARIOS II",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "martes",
+        "hora": 18,
+        "materia": "DESARROLLO DEL CAPITAL HUMANO",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 18,
+        "materia": "DESARROLLO DEL CAPITAL HUMANO",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "jueves",
+        "hora": 18,
+        "materia": "LIDERAZGO DE EQUIPOS DE ALTO DESEMPEÑO",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "viernes",
+        "hora": 18,
+        "materia": "DESARROLLO DEL CAPITAL HUMANO",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "lunes",
+        "hora": 19,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "martes",
+        "hora": 19,
+        "materia": "PROYECTO INTEGRADOR II",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 19,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "jueves",
+        "hora": 19,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "viernes",
+        "hora": 19,
+        "materia": "DESARROLLO DEL CAPITAL HUMANO",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "lunes",
+        "hora": 20,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "martes",
+        "hora": 20,
+        "materia": "PROYECTO INTEGRADOR II",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 20,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "jueves",
+        "hora": 20,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "viernes",
+        "hora": 20,
+        "materia": "DESARROLLO DEL CAPITAL HUMANO",
+        "docente": "Marco Antonio Hernandez Granados"
+      }
+    ],
+    "5°A (EFEP)": [
+      {
+        "dia": "viernes",
+        "hora": 12,
+        "materia": "TUTORIA",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "lunes",
+        "hora": 13,
+        "materia": "ESTUDIO FINANCIERO",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "martes",
+        "hora": 13,
+        "materia": "EVALUACIÓN FINANCIERA DE PROYECTOS",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 13,
+        "materia": "LIDERAZGO DE EQUIPOS DE ALTO DESEMPEÑO",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "viernes",
+        "hora": 13,
+        "materia": "TUTORIA",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "lunes",
+        "hora": 14,
+        "materia": "ESTUDIO FINANCIERO",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "martes",
+        "hora": 14,
+        "materia": "EVALUACIÓN FINANCIERA DE PROYECTOS",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 14,
+        "materia": "LIDERAZGO DE EQUIPOS DE ALTO DESEMPEÑO",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "jueves",
+        "hora": 14,
+        "materia": "DIAGNÓSTICO LOCAL Y REGIONAL",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "viernes",
+        "hora": 14,
+        "materia": "EVALUACIÓN FINANCIERA DE PROYECTOS",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "lunes",
+        "hora": 15,
+        "materia": "EVALUACIÓN FINANCIERA DE PROYECTOS",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "martes",
+        "hora": 15,
+        "materia": "ESTUDIO FINANCIERO",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 15,
+        "materia": "DIAGNÓSTICO LOCAL Y REGIONAL",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "jueves",
+        "hora": 15,
+        "materia": "ADMINISTRACIÓN DE PROYECTOS II",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "viernes",
+        "hora": 15,
+        "materia": "EVALUACIÓN FINANCIERA DE PROYECTOS",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "lunes",
+        "hora": 16,
+        "materia": "EVALUACIÓN FINANCIERA DE PROYECTOS",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "martes",
+        "hora": 16,
+        "materia": "ESTUDIO FINANCIERO",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 16,
+        "materia": "DIAGNÓSTICO LOCAL Y REGIONAL",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "jueves",
+        "hora": 16,
+        "materia": "ADMINISTRACIÓN DE PROYECTOS II",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "viernes",
+        "hora": 16,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "lunes",
+        "hora": 17,
+        "materia": "PROYECTO INTEGRADOR II",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "martes",
+        "hora": 17,
+        "materia": "PROYECTO INTEGRADOR II",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 17,
+        "materia": "ESTUDIO FINANCIERO",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "jueves",
+        "hora": 17,
+        "materia": "LIDERAZGO DE EQUIPOS DE ALTO DESEMPEÑO",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "viernes",
+        "hora": 17,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "lunes",
+        "hora": 18,
+        "materia": "PROYECTO INTEGRADOR II",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "martes",
+        "hora": 18,
+        "materia": "PROYECTO INTEGRADOR II",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 18,
+        "materia": "ESTUDIO FINANCIERO",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "jueves",
+        "hora": 18,
+        "materia": "LIDERAZGO DE EQUIPOS DE ALTO DESEMPEÑO",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "viernes",
+        "hora": 18,
+        "materia": "ADMINISTRACIÓN DE PROYECTOS II",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "lunes",
+        "hora": 19,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "martes",
+        "hora": 19,
+        "materia": "DIAGNÓSTICO LOCAL Y REGIONAL",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 19,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "jueves",
+        "hora": 19,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "viernes",
+        "hora": 19,
+        "materia": "ADMINISTRACIÓN DE PROYECTOS II",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "lunes",
+        "hora": 20,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "martes",
+        "hora": 20,
+        "materia": "DIAGNÓSTICO LOCAL Y REGIONAL",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 20,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "jueves",
+        "hora": 20,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "viernes",
+        "hora": 20,
+        "materia": "ADMINISTRACIÓN DE PROYECTOS II",
+        "docente": "Victor Daniel Mejia Pineda"
+      }
+    ],
+    "5°B (EFEP)": [
+      {
+        "dia": "jueves",
+        "hora": 12,
+        "materia": "DIAGNÓSTICO LOCAL Y REGIONAL",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "lunes",
+        "hora": 13,
+        "materia": "TUTORIA",
+        "docente": "Iván De la Selva Hernández"
+      },
+      {
+        "dia": "martes",
+        "hora": 13,
+        "materia": "PROYECTO INTEGRADOR II",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 13,
+        "materia": "EVALUACIÓN FINANCIERA DE PROYECTOS",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "jueves",
+        "hora": 13,
+        "materia": "ADMINISTRACIÓN DE PROYECTOS II",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "viernes",
+        "hora": 13,
+        "materia": "ADMINISTRACIÓN DE PROYECTOS II",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "lunes",
+        "hora": 14,
+        "materia": "TUTORIA",
+        "docente": "Iván De la Selva Hernández"
+      },
+      {
+        "dia": "martes",
+        "hora": 14,
+        "materia": "PROYECTO INTEGRADOR II",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 14,
+        "materia": "EVALUACIÓN FINANCIERA DE PROYECTOS",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "jueves",
+        "hora": 14,
+        "materia": "ADMINISTRACIÓN DE PROYECTOS II",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "viernes",
+        "hora": 14,
+        "materia": "DIAGNÓSTICO LOCAL Y REGIONAL",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "lunes",
+        "hora": 15,
+        "materia": "PROYECTO INTEGRADOR II",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "martes",
+        "hora": 15,
+        "materia": "DIAGNÓSTICO LOCAL Y REGIONAL",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 15,
+        "materia": "ESTUDIO FINANCIERO",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "jueves",
+        "hora": 15,
+        "materia": "EVALUACIÓN FINANCIERA DE PROYECTOS",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "viernes",
+        "hora": 15,
+        "materia": "DIAGNÓSTICO LOCAL Y REGIONAL",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "lunes",
+        "hora": 16,
+        "materia": "PROYECTO INTEGRADOR II",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "martes",
+        "hora": 16,
+        "materia": "DIAGNÓSTICO LOCAL Y REGIONAL",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 16,
+        "materia": "ESTUDIO FINANCIERO",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "jueves",
+        "hora": 16,
+        "materia": "EVALUACIÓN FINANCIERA DE PROYECTOS",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "viernes",
+        "hora": 16,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "lunes",
+        "hora": 17,
+        "materia": "ESTUDIO FINANCIERO",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "martes",
+        "hora": 17,
+        "materia": "ESTUDIO FINANCIERO",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 17,
+        "materia": "ADMINISTRACIÓN DE PROYECTOS II",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "jueves",
+        "hora": 17,
+        "materia": "LIDERAZGO DE EQUIPOS DE ALTO DESEMPEÑO",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "viernes",
+        "hora": 17,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "lunes",
+        "hora": 18,
+        "materia": "ESTUDIO FINANCIERO",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "martes",
+        "hora": 18,
+        "materia": "ESTUDIO FINANCIERO",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 18,
+        "materia": "ADMINISTRACIÓN DE PROYECTOS II",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "jueves",
+        "hora": 18,
+        "materia": "LIDERAZGO DE EQUIPOS DE ALTO DESEMPEÑO",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "viernes",
+        "hora": 18,
+        "materia": "LIDERAZGO DE EQUIPOS DE ALTO DESEMPEÑO",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "lunes",
+        "hora": 19,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "martes",
+        "hora": 19,
+        "materia": "EVALUACIÓN FINANCIERA DE PROYECTOS",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 19,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "jueves",
+        "hora": 19,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "viernes",
+        "hora": 19,
+        "materia": "LIDERAZGO DE EQUIPOS DE ALTO DESEMPEÑO",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "lunes",
+        "hora": 20,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "martes",
+        "hora": 20,
+        "materia": "EVALUACIÓN FINANCIERA DE PROYECTOS",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 20,
+        "materia": "INGLES V",
+        "docente": ""
+      },
+      {
+        "dia": "jueves",
+        "hora": 20,
+        "materia": "INGLES V",
+        "docente": ""
+      }
+    ],
+    "8°A": [
+      {
+        "dia": "lunes",
+        "hora": 13,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "martes",
+        "hora": 13,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Iván De la Selva Hernández"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 13,
+        "materia": "RESPONSABILIDAD SOCIAL EMPRESARIAL",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "jueves",
+        "hora": 13,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Iván De la Selva Hernández"
+      },
+      {
+        "dia": "viernes",
+        "hora": 13,
+        "materia": "TUTORIA",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "lunes",
+        "hora": 14,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "martes",
+        "hora": 14,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Iván De la Selva Hernández"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 14,
+        "materia": "RESPONSABILIDAD SOCIAL EMPRESARIAL",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "jueves",
+        "hora": 14,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Iván De la Selva Hernández"
+      },
+      {
+        "dia": "viernes",
+        "hora": 14,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "lunes",
+        "hora": 15,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Iván De la Selva Hernández"
+      },
+      {
+        "dia": "martes",
+        "hora": 15,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 15,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "jueves",
+        "hora": 15,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "viernes",
+        "hora": 15,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "lunes",
+        "hora": 16,
+        "materia": "Inglés VIII",
+        "docente": "Sagrario"
+      },
+      {
+        "dia": "martes",
+        "hora": 16,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 16,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "jueves",
+        "hora": 16,
+        "materia": "TUTORIA",
+        "docente": "Mariana Santillán Arroyo"
+      },
+      {
+        "dia": "viernes",
+        "hora": 16,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "lunes",
+        "hora": 17,
+        "materia": "Inglés VIII",
+        "docente": "Sagrario"
+      },
+      {
+        "dia": "martes",
+        "hora": 17,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 17,
+        "materia": "Inglés VIII",
+        "docente": "Sagrario"
+      },
+      {
+        "dia": "jueves",
+        "hora": 17,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "viernes",
+        "hora": 17,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "lunes",
+        "hora": 18,
+        "materia": "Inglés VIII",
+        "docente": "Sagrario"
+      },
+      {
+        "dia": "martes",
+        "hora": 18,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 18,
+        "materia": "Inglés VIII",
+        "docente": "Sagrario"
+      },
+      {
+        "dia": "jueves",
+        "hora": 18,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "lunes",
+        "hora": 19,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "martes",
+        "hora": 19,
+        "materia": "RESPONSABILIDAD SOCIAL EMPRESARIAL",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 19,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "jueves",
+        "hora": 19,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "lunes",
+        "hora": 20,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "martes",
+        "hora": 20,
+        "materia": "RESPONSABILIDAD SOCIAL EMPRESARIAL",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 20,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Victor Daniel Mejia Pineda"
+      },
+      {
+        "dia": "jueves",
+        "hora": 20,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Victor Daniel Mejia Pineda"
+      }
+    ],
+    "8°B": [
+      {
+        "dia": "lunes",
+        "hora": 13,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Daniela Placido Soriano"
+      },
+      {
+        "dia": "martes",
+        "hora": 13,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 13,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "jueves",
+        "hora": 13,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "viernes",
+        "hora": 13,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Daniela Placido Soriano"
+      },
+      {
+        "dia": "lunes",
+        "hora": 14,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Daniela Placido Soriano"
+      },
+      {
+        "dia": "martes",
+        "hora": 14,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 14,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "jueves",
+        "hora": 14,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "viernes",
+        "hora": 14,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Daniela Placido Soriano"
+      },
+      {
+        "dia": "lunes",
+        "hora": 15,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "martes",
+        "hora": 15,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 15,
+        "materia": "TUTORIA",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "viernes",
+        "hora": 15,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "lunes",
+        "hora": 16,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "martes",
+        "hora": 16,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 16,
+        "materia": "TUTORIA",
+        "docente": "Irma Elizabeth Bautista Valencia"
+      },
+      {
+        "dia": "jueves",
+        "hora": 16,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Daniela Placido Soriano"
+      },
+      {
+        "dia": "viernes",
+        "hora": 16,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "lunes",
+        "hora": 17,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "martes",
+        "hora": 17,
+        "materia": "RESPONSABILIDAD SOCIAL EMPRESARIAL",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 17,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "jueves",
+        "hora": 17,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "viernes",
+        "hora": 17,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "lunes",
+        "hora": 18,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Karla Escalante Alarcón"
+      },
+      {
+        "dia": "martes",
+        "hora": 18,
+        "materia": "RESPONSABILIDAD SOCIAL EMPRESARIAL",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 18,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "jueves",
+        "hora": 18,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "viernes",
+        "hora": 18,
+        "materia": "Inglés VIII",
+        "docente": "Santiago Salvador Marines"
+      },
+      {
+        "dia": "martes",
+        "hora": 19,
+        "materia": "Inglés VIII",
+        "docente": "Santiago Salvador Marines"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 19,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "jueves",
+        "hora": 19,
+        "materia": "RESPONSABILIDAD SOCIAL EMPRESARIAL",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "viernes",
+        "hora": 19,
+        "materia": "Inglés VIII",
+        "docente": "Santiago Salvador Marines"
+      },
+      {
+        "dia": "martes",
+        "hora": 20,
+        "materia": "Inglés VIII",
+        "docente": "Santiago Salvador Marines"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 20,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Juan Carlos Rodriguez Olmedo"
+      },
+      {
+        "dia": "jueves",
+        "hora": 20,
+        "materia": "RESPONSABILIDAD SOCIAL EMPRESARIAL",
+        "docente": "Abner Hesli Rojas Calva"
+      },
+      {
+        "dia": "viernes",
+        "hora": 20,
+        "materia": "Inglés VIII",
+        "docente": "Santiago Salvador Marines"
+      }
+    ],
+    "8°C": [
+      {
+        "dia": "martes",
+        "hora": 13,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "jueves",
+        "hora": 13,
+        "materia": "RESPONSABILIDAD SOCIAL EMPRESARIAL",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "viernes",
+        "hora": 13,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "lunes",
+        "hora": 14,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "martes",
+        "hora": 14,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "jueves",
+        "hora": 14,
+        "materia": "RESPONSABILIDAD SOCIAL EMPRESARIAL",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "viernes",
+        "hora": 14,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "lunes",
+        "hora": 15,
+        "materia": "EMPRENDIMIENTO",
+        "docente": "Mitzi Ailed Rosario Morero Ramirez"
+      },
+      {
+        "dia": "martes",
+        "hora": 15,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Iván De la Selva Hernández"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 15,
+        "materia": "TUTORIA",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "jueves",
+        "hora": 15,
+        "materia": "Inglés VIII",
+        "docente": "Daniela Placido Soriano"
+      },
+      {
+        "dia": "viernes",
+        "hora": 15,
+        "materia": "RESPONSABILIDAD SOCIAL EMPRESARIAL",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "lunes",
+        "hora": 16,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Iván De la Selva Hernández"
+      },
+      {
+        "dia": "martes",
+        "hora": 16,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Iván De la Selva Hernández"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 16,
+        "materia": "TUTORIA",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "jueves",
+        "hora": 16,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "viernes",
+        "hora": 16,
+        "materia": "RESPONSABILIDAD SOCIAL EMPRESARIAL",
+        "docente": "Horacio Sánchez Hernández"
+      },
+      {
+        "dia": "lunes",
+        "hora": 17,
+        "materia": "Inglés VIII",
+        "docente": "Daniela Placido Soriano"
+      },
+      {
+        "dia": "martes",
+        "hora": 17,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 17,
+        "materia": "Inglés VIII",
+        "docente": "Daniela Placido Soriano"
+      },
+      {
+        "dia": "jueves",
+        "hora": 17,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Iván De la Selva Hernández"
+      },
+      {
+        "dia": "viernes",
+        "hora": 17,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "lunes",
+        "hora": 18,
+        "materia": "Inglés VIII",
+        "docente": "Daniela Placido Soriano"
+      },
+      {
+        "dia": "martes",
+        "hora": 18,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 18,
+        "materia": "Inglés VIII",
+        "docente": "Daniela Placido Soriano"
+      },
+      {
+        "dia": "jueves",
+        "hora": 18,
+        "materia": "AUDITORÍA ADMINISTRATIVA",
+        "docente": "Iván De la Selva Hernández"
+      },
+      {
+        "dia": "viernes",
+        "hora": 18,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "lunes",
+        "hora": 19,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "martes",
+        "hora": 19,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 19,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "jueves",
+        "hora": 19,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "viernes",
+        "hora": 19,
+        "materia": "NEGOCIACIÓN Y TOMA DE DECISIONES EMPRESARIALES",
+        "docente": "Marco Antonio Hernandez Granados"
+      },
+      {
+        "dia": "lunes",
+        "hora": 20,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "martes",
+        "hora": 20,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "miercoles",
+        "hora": 20,
+        "materia": "FORMULACIÓN DE PROYECTOS",
+        "docente": "Gabriela Lazcano Cortes"
+      },
+      {
+        "dia": "jueves",
+        "hora": 20,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      },
+      {
+        "dia": "viernes",
+        "hora": 20,
+        "materia": "LOGÍSTICA ADMINISTRATIVA",
+        "docente": "Cristian Arturo Granados Herrera"
+      }
+    ]
+  },
+  "generado": "2026-04-22T04:16:20.579Z"
+}

@@ -68,6 +68,21 @@ export default function MateriasEspecialidades({ coordinacion, onVolver }) {
 
     const colorCiclo = (ciclo) => ({ BASE: '#3D7B93', TSU: '#FCB814', FORMACION_FINAL: '#81C99C' }[ciclo] || '#ccc')
 
+    const toggleMismoHorario = async (m) => {
+        const nuevo = !m.mismoHorario
+        try {
+            await axios.patch(`http://localhost:3000/api/programas/materias/${m.id}/mismo-horario`, { mismoHorario: nuevo })
+            // actualizar local sin recargar todo
+            setMaterias(prev => {
+                const updated = { ...prev }
+                for (const key of Object.keys(updated)) {
+                    updated[key] = updated[key].map(mat => mat.id === m.id ? { ...mat, mismoHorario: nuevo } : mat)
+                }
+                return updated
+            })
+        } catch { setError('Error al cambiar mismo horario') }
+    }
+
     return (
         <div style={{ fontFamily: 'monospace', minHeight: '100vh', backgroundColor: '#f5f5f5' }}>
             <div style={{ backgroundColor: '#FCB814', padding: '1rem 2rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
@@ -113,6 +128,14 @@ export default function MateriasEspecialidades({ coordinacion, onVolver }) {
                                                 <span style={{ fontSize: '0.75rem', backgroundColor: '#eee', padding: '0.15rem 0.4rem', borderRadius: '0.3rem' }}>{m.horasSemanales}h</span>
                                                 {m.esTutoria && <span style={{ fontSize: '0.75rem', backgroundColor: '#81C99C', padding: '0.15rem 0.4rem', borderRadius: '0.3rem' }}>Tutoría</span>}
                                                 {m.esIngles && <span style={{ fontSize: '0.75rem', backgroundColor: '#3D7B93', color: 'white', padding: '0.15rem 0.4rem', borderRadius: '0.3rem' }}>Inglés</span>}
+                                                <button
+                                                    title="Mismo horario para todos los grupos del mismo grado"
+                                                    onClick={e => { e.stopPropagation(); toggleMismoHorario(m) }}
+                                                    style={{ fontSize: '0.72rem', padding: '0.15rem 0.5rem', borderRadius: '0.3rem', border: 'none', cursor: 'pointer', fontWeight: 'bold',
+                                                        backgroundColor: m.mismoHorario ? '#8781BD' : '#eee',
+                                                        color:           m.mismoHorario ? 'white'   : '#636466' }}>
+                                                    🔗 {m.mismoHorario ? 'Mismo horario' : 'Horario libre'}
+                                                </button>
                                                 {(espMateria[m.id] || []).map(e => (
                                                     <span key={e.especialidadId} style={{ fontSize: '0.72rem', backgroundColor: '#F26649', color: 'white', padding: '0.15rem 0.4rem', borderRadius: '0.3rem' }}>
                                                         P{e.prioridad}: {e.especialidad.nombre}

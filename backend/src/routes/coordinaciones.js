@@ -116,8 +116,10 @@ router.put('/grupos/:id', async (req, res) => {
 // POST /api/coordinaciones/generar-horarios-global
 router.post('/generar-horarios-global', async (req, res) => {
     try {
-        const { generarHorarios } = require('../algorithm/scheduler')
-        const { coordinacionIds } = req.body
+        const fs   = require('fs')
+        const path = require('path')
+        const { generarHorariosGeneticos } = require('../algorithm/genetic')
+        const { coordinacionIds, usarSemillaManual } = req.body
 
         if (!coordinacionIds?.length) return res.status(400).json({ error: 'No se seleccionaron coordinaciones' })
 
@@ -190,12 +192,37 @@ router.post('/generar-horarios-global', async (req, res) => {
                 nombreMateria:      c.materia.nombre,
                 horasMateria:       c.materia.horasSemanales,
                 tsu:                c.materia.tsu || null,
-                tipoSalonRequerido: c.materia.tipoSalonRequerido || null
+                tipoSalonRequerido: c.materia.tipoSalonRequerido || null,
+                mismoHorario:       c.materia.mismoHorario || false,
             })),
             salones: [...salonesMap.values()]
         }
 
-        const resultado = generarHorarios(datos)
+        // ── Semilla manual opcional (warm start) ──────────────────────
+        let semillaInicial = null
+        if (usarSemillaManual !== false) {
+            try {
+                const solPath = path.join(__dirname, '../../prisma/_solucion-manual.json')
+                if (fs.existsSync(solPath)) {
+                    const sol = JSON.parse(fs.readFileSync(solPath, 'utf8'))
+                    semillaInicial = []
+                    Object.entries(sol.grupos || {}).forEach(([grupoNombre, slots]) => {
+                        slots.forEach(s => {
+                            if (s.docente && s.materia && s.dia && typeof s.hora === 'number') {
+                                semillaInicial.push({ grupo: grupoNombre, ...s })
+                            }
+                        })
+                    })
+                    console.log(`[SEMILLA MANUAL] ${semillaInicial.length} slots cargados desde _solucion-manual.json`)
+                }
+            } catch (e) {
+                console.log('[SEMILLA MANUAL] error cargando:', e.message)
+                semillaInicial = null
+            }
+        }
+
+        const resultado = generarHorariosGeneticos(datos, semillaInicial ? { semillaInicial } : {})
+        if (resultado.logsGeneticos) resultado.logsGeneticos.forEach(l => console.log(l))
 
         // ── Persistir en HorarioGrupo ─────────────────────────────────
         const diaEnumMap = {

@@ -52,16 +52,32 @@ router.delete('/materias/:id', async (req, res) => {
 // PUT /api/programas/materias/:id
 router.put('/materias/:id', async (req, res) => {
     try {
-        const { nombre, horasSemanales, tipoSalonRequerido, esTutoria, esIngles } = req.body
+        const { nombre, horasSemanales, tipoSalonRequerido, esTutoria, esIngles, mismoHorario } = req.body
         const materia = await prisma.materia.update({
             where: { id: parseInt(req.params.id) },
             data: {
                 nombre,
                 horasSemanales:     parseInt(horasSemanales),
                 tipoSalonRequerido: tipoSalonRequerido || null,
-                esTutoria:          esTutoria || false,
-                esIngles:           esIngles  || false
+                esTutoria:          esTutoria    || false,
+                esIngles:           esIngles     || false,
+                mismoHorario:       mismoHorario || false,
             }
+        })
+        res.json(materia)
+    } catch (error) {
+        console.error(error)
+        res.status(500).json({ error: 'Error del servidor' })
+    }
+})
+
+// PATCH /api/programas/materias/:id/mismo-horario
+router.patch('/materias/:id/mismo-horario', async (req, res) => {
+    try {
+        const { mismoHorario } = req.body
+        const materia = await prisma.materia.update({
+            where: { id: parseInt(req.params.id) },
+            data:  { mismoHorario: !!mismoHorario }
         })
         res.json(materia)
     } catch (error) {

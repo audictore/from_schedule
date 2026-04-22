@@ -162,6 +162,24 @@ const REGLAS = [
       especialidades: [{ nombre: 'Recursos Humanos', prioridad: 2 }, { nombre: 'Administración', prioridad: 1 }] },
     { palabras: ['SUELDOS', 'SALARIOS'],
       especialidades: [{ nombre: 'Contabilidad y Finanzas', prioridad: 1 }, { nombre: 'Recursos Humanos', prioridad: 2 }] },
+
+    // ── Materias LAGE sin clasificar ─────────────────────────────────────────
+    { palabras: ['AUDITORIA', 'AUDITORÍA'],
+      especialidades: [{ nombre: 'Administración', prioridad: 1 }, { nombre: 'Contabilidad y Finanzas', prioridad: 2 }] },
+    { palabras: ['DIAGNOSTICO', 'DIAGNÓSTICO'],
+      especialidades: [{ nombre: 'Administración', prioridad: 1 }] },
+    { palabras: ['FORMULACION DE PROYECTOS', 'FORMULACIÓN DE PROYECTOS'],
+      especialidades: [{ nombre: 'Gestión de TI', prioridad: 1 }, { nombre: 'Administración', prioridad: 2 }] },
+    { palabras: ['HABILIDADES SOCIOEMOCIONALES', 'MANEJO DE CONFLICTOS', 'SOCIOEMOCIONAL'],
+      especialidades: [{ nombre: 'Recursos Humanos', prioridad: 1 }, { nombre: 'Administración', prioridad: 2 }] },
+    { palabras: ['LIDERAZGO'],
+      especialidades: [{ nombre: 'Recursos Humanos', prioridad: 1 }, { nombre: 'Administración', prioridad: 2 }] },
+    { palabras: ['MICROECONOMIA', 'MICROECONOMÍA', 'MACROECONOMIA', 'MACROECONOMÍA', 'ECONOMIA', 'ECONOMÍA'],
+      especialidades: [{ nombre: 'Administración', prioridad: 1 }, { nombre: 'Estadística', prioridad: 2 }] },
+    { palabras: ['NEGOCIACION', 'NEGOCIACIÓN', 'TOMA DE DECISIONES'],
+      especialidades: [{ nombre: 'Administración', prioridad: 1 }] },
+    { palabras: ['PLANEACION', 'PLANEACIÓN', 'PLANEAMIENTO', 'ESTRATEGICA', 'ESTRATÉGICA'],
+      especialidades: [{ nombre: 'Administración', prioridad: 1 }] },
 ]
 
 // ── Función auxiliar: coincidencia con límites de palabra ──────────────────

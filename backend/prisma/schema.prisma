@@ -69,6 +69,7 @@ model Materia {
   tipoSalonRequerido TipoSalon?
   esTutoria          Boolean               @default(false)
   esIngles           Boolean               @default(false)
+  mismoHorario       Boolean               @default(false)
   tsu                String?
   cuatrimestreId     Int
   cargaAcademica     CargaAcademica[]
