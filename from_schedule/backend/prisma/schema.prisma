@@ -1,0 +1,310 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Usuario {
+  id             Int            @id @default(autoincrement())
+  nombre         String
+  email          String         @unique
+  password       String
+  rol            Rol
+  creadoEn       DateTime       @default(now())
+  coordinaciones Coordinacion[]
+}
+
+model Edificio {
+  id      Int     @id @default(autoincrement())
+  nombre  String
+  salones Salon[]
+}
+
+model Salon {
+  id             Int                 @id @default(autoincrement())
+  nombre         String
+  tipo           TipoSalon
+  capacidad      Int
+  edificioId     Int
+  coordinaciones CoordinacionSalon[]
+  horarioGrupos  HorarioGrupo[]
+  edificio       Edificio            @relation(fields: [edificioId], references: [id])
+  salonMaterias  SalonMateria[]
+}
+
+model Programa {
+  id             Int            @id @default(autoincrement())
+  nombre         String
+  tipo           TipoPrograma
+  coordinaciones Coordinacion[]
+  cuatrimestres  Cuatrimestre[]
+  tsus           ProgramaTSU[]
+}
+
+model ProgramaTSU {
+  id         Int      @id @default(autoincrement())
+  nombre     String
+  programaId Int
+  programa   Programa @relation(fields: [programaId], references: [id])
+}
+
+model Cuatrimestre {
+  id         Int         @id @default(autoincrement())
+  numero     Int
+  ciclo      CicloCuatri
+  tsu        String?
+  programaId Int
+  programa   Programa    @relation(fields: [programaId], references: [id])
+  grupos     Grupo[]
+  materias   Materia[]
+}
+
+model Materia {
+  id                 Int                   @id @default(autoincrement())
+  nombre             String
+  horasSemanales     Int
+  tipoSalonRequerido TipoSalon?
+  esTutoria          Boolean               @default(false)
+  esIngles           Boolean               @default(false)
+  tsu                String?
+  cuatrimestreId     Int
+  cargaAcademica     CargaAcademica[]
+  docenteMaterias    DocenteMateria[]
+  horarioGrupos      HorarioGrupo[]
+  cuatrimestre       Cuatrimestre          @relation(fields: [cuatrimestreId], references: [id])
+  especialidades     MateriaEspecialidad[]
+  salonMaterias      SalonMateria[]
+}
+
+model SalonMateria {
+  salonId   Int
+  materiaId Int
+  materia   Materia @relation(fields: [materiaId], references: [id])
+  salon     Salon   @relation(fields: [salonId], references: [id])
+
+  @@id([salonId, materiaId])
+}
+
+model Especialidad {
+  id       Int                   @id @default(autoincrement())
+  nombre   String                @unique
+  docentes DocenteEspecialidad[]
+  materias MateriaEspecialidad[]
+}
+
+model DocenteEspecialidad {
+  docenteId      Int
+  especialidadId Int
+  docente        Docente      @relation(fields: [docenteId], references: [id])
+  especialidad   Especialidad @relation(fields: [especialidadId], references: [id])
+
+  @@id([docenteId, especialidadId])
+}
+
+model MateriaEspecialidad {
+  materiaId      Int
+  especialidadId Int
+  prioridad      Int          @default(1)
+  especialidad   Especialidad @relation(fields: [especialidadId], references: [id])
+  materia        Materia      @relation(fields: [materiaId], references: [id])
+
+  @@id([materiaId, especialidadId])
+}
+
+model Docente {
+  id                Int                   @id @default(autoincrement())
+  nombre            String
+  email             String?               @unique
+  tipo              TipoDocente
+  sindicalizado     Boolean               @default(false)
+  horasMinSindicato Int?
+  gradoAcademico    GradoAcademico
+  especialidad      String?
+  horasClaseMaximas Int                   @default(0)
+  cargaAcademica    CargaAcademica[]
+  cargaHoras        CargaHorasDocente[]
+  coordinaciones    CoordinacionDocente[]
+  especialidades    DocenteEspecialidad[]
+  docenteMaterias   DocenteMateria[]
+}
+
+model DocenteMateria {
+  docenteId Int
+  materiaId Int
+  docente   Docente @relation(fields: [docenteId], references: [id])
+  materia   Materia @relation(fields: [materiaId], references: [id])
+
+  @@id([docenteId, materiaId])
+}
+
+model Periodo {
+  id             Int            @id @default(autoincrement())
+  nombre         String
+  fechaInicio    DateTime
+  fechaFin       DateTime
+  estado         EstadoPeriodo  @default(CONFIGURACION)
+  coordinaciones Coordinacion[]
+}
+
+model Coordinacion {
+  id             Int                   @id @default(autoincrement())
+  periodoId      Int
+  programaId     Int
+  coordinadorId  Int
+  estado         EstadoCoordinacion    @default(ABIERTO)
+  cargaAcademica CargaAcademica[]
+  cargaHoras     CargaHorasDocente[]
+  coordinador    Usuario               @relation(fields: [coordinadorId], references: [id])
+  periodo        Periodo               @relation(fields: [periodoId], references: [id])
+  programa       Programa              @relation(fields: [programaId], references: [id])
+  docentes       CoordinacionDocente[]
+  salones        CoordinacionSalon[]
+  grupos         Grupo[]
+}
+
+model CoordinacionDocente {
+  coordinacionId Int
+  docenteId      Int
+  disponibilidad Json?
+  coordinacion   Coordinacion @relation(fields: [coordinacionId], references: [id])
+  docente        Docente      @relation(fields: [docenteId], references: [id])
+
+  @@id([coordinacionId, docenteId])
+}
+
+model CoordinacionSalon {
+  coordinacionId Int
+  salonId        Int
+  coordinacion   Coordinacion @relation(fields: [coordinacionId], references: [id])
+  salon          Salon        @relation(fields: [salonId], references: [id])
+
+  @@id([coordinacionId, salonId])
+}
+
+model Grupo {
+  id              Int              @id @default(autoincrement())
+  nombre          String
+  turno           Turno
+  cantidadAlumnos Int
+  cuatrimestreId  Int
+  coordinacionId  Int
+  cargaAcademica  CargaAcademica[]
+  coordinacion    Coordinacion     @relation(fields: [coordinacionId], references: [id])
+  cuatrimestre    Cuatrimestre     @relation(fields: [cuatrimestreId], references: [id])
+  horarioGrupos   HorarioGrupo[]
+}
+
+model CargaAcademica {
+  id             Int          @id @default(autoincrement())
+  coordinacionId Int
+  docenteId      Int
+  materiaId      Int
+  grupoId        Int
+  estado         EstadoCarga  @default(PROPUESTO)
+  coordinacion   Coordinacion @relation(fields: [coordinacionId], references: [id])
+  docente        Docente      @relation(fields: [docenteId], references: [id])
+  grupo          Grupo        @relation(fields: [grupoId], references: [id])
+  materia        Materia      @relation(fields: [materiaId], references: [id])
+}
+
+model CargaHorasDocente {
+  id                 Int          @id @default(autoincrement())
+  coordinacionId     Int
+  docenteId          Int
+  horasInvestigacion Int          @default(0)
+  horasGestion       Int          @default(0)
+  horasAsesorias     Int          @default(0)
+  alumnosEstadia     Int          @default(0)
+  horasPreparacion   Int          @default(0)
+  horasClaseMinimas  Int          @default(0)
+  coordinacion       Coordinacion @relation(fields: [coordinacionId], references: [id])
+  docente            Docente      @relation(fields: [docenteId], references: [id])
+
+  @@unique([coordinacionId, docenteId])
+}
+
+model HorarioGrupo {
+  id         Int     @id @default(autoincrement())
+  grupoId    Int
+  materiaId  Int
+  salonId    Int
+  dia        Dia
+  horaInicio Int
+  horaFin    Int
+  grupo      Grupo   @relation(fields: [grupoId], references: [id])
+  materia    Materia @relation(fields: [materiaId], references: [id])
+  salon      Salon   @relation(fields: [salonId], references: [id])
+}
+
+enum Rol {
+  ADMIN
+  COORDINADOR
+}
+
+enum TipoSalon {
+  NORMAL
+  MULTIMEDIA
+  MULTIUSOS
+}
+
+enum TipoPrograma {
+  CARRERA
+  MAESTRIA
+  DOCTORADO
+}
+
+enum CicloCuatri {
+  BASE
+  TSU
+  FORMACION_FINAL
+}
+
+enum TipoDocente {
+  PA
+  PTC
+  ADMINISTRATIVO
+  COORDINADOR
+}
+
+enum GradoAcademico {
+  LICENCIATURA
+  MAESTRIA
+  DOCTORADO
+}
+
+enum EstadoPeriodo {
+  CONFIGURACION
+  CAPTURA
+  EJECUCION
+  CONFLICTO
+  CERRADO
+}
+
+enum EstadoCoordinacion {
+  ABIERTO
+  CERRADO
+  REAPERTURA_SOLICITADA
+}
+
+enum Turno {
+  MATUTINO
+  VESPERTINO
+}
+
+enum EstadoCarga {
+  PROPUESTO
+  APROBADO
+  MODIFICADO
+}
+
+enum Dia {
+  LUNES
+  MARTES
+  MIERCOLES
+  JUEVES
+  VIERNES
+  SABADO
+}
